@@ -764,28 +764,7 @@
     }
     .footer-nav a:hover { color: var(--gold); }
 
-    /* ── CORNER BRACKETS ─────────────────────────────────────────── */
-    .brackets {
-      position: relative;
-    }
-    .brackets::before, .brackets::after {
-      content: '';
-      position: absolute;
-      width: 20px; height: 20px;
-      pointer-events: none;
-    }
-    .brackets::before {
-      top: -8px; left: -8px;
-      border-top: 2px solid var(--gold);
-      border-left: 2px solid var(--gold);
-    }
-    .brackets::after {
-      bottom: -8px; right: -8px;
-      border-bottom: 2px solid var(--blue);
-      border-right: 2px solid var(--blue);
-    }
-
-    /* ── RESPONSIVE ──────────────────────────────────────────────── */
+      /* ── RESPONSIVE ──────────────────────────────────────────────── */
     @media (max-width: 900px) {
       nav { padding: 1rem 2rem; }
       section { padding: 7rem 2rem 3rem; }
